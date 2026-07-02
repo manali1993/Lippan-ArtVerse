@@ -98,7 +98,7 @@ function setupContactForm() {
 
     var subject = encodeURIComponent("Inquiry from " + name + " — Lippan ArtVerse");
     var body = encodeURIComponent(message + "\n\n— " + name + " (" + email + ")");
-    var mailtoLink = "mailto:hello@lippanartverse.com?subject=" + subject + "&body=" + body;
+    var mailtoLink = "mailto:manaliartistry@gmail.com?subject=" + subject + "&body=" + body;
 
     window.location.href = mailtoLink;
 
